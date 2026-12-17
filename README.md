@@ -4,7 +4,6 @@ A cybersecurity engineering student, Tunisia. I started in networking and moved 
 
 ### What am I working on?
 - Strengthening my SOC, NOC, VOC and IDS/IPS skills
-- Recently co-built **Sentinels SOC**, a lab using Wazuh, TheHive, Cortex, MISP, n8n and machine learning
 
 ### What tools do I use?
 - **Security:** Kali Linux, Nmap, Metasploit, Burp Suite, Wireshark
