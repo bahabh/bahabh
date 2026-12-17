@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Baha 👋
 
-<!--
-**bahabh/bahabh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A cybersecurity engineering student, Tunisia. I started in networking and moved into security.
 
-Here are some ideas to get you started:
+### What am I working on?
+- Strengthening my SOC, NOC, VOC and IDS/IPS skills
+- Recently co-built **Sentinels SOC**, a lab using Wazuh, TheHive, Cortex, MISP, n8n and machine learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What tools do I use?
+- **Security:** Kali Linux, Nmap, Metasploit, Burp Suite, Wireshark
+- **SOC:** Wazuh, TheHive, Cortex, MISP, n8n
+- **Networking:** pfSense, OPNsense, GNS3
+
+### How to reach me
+- Links: [baha-benhassine](https://lnk.bio/Baha_benhassine)
+- Email: [bahabenhassine2@gmail.com](mailto:bahabenhassine2@gmail.com)
